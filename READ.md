@@ -4,7 +4,7 @@
 
 I am a Biostatistician passionate about Health Economics & Outcomes Research (HEOR), Bayesian statistics, and evidence synthesis. I enjoy developing reproducible statistical workflows in R and applying advanced analytical methods to support healthcare decision-making.
 
-### 🔬 Areas of Interest
+### Areas of Interest
 - Bayesian Statistics
 - Network Meta-Analysis (NMA)
 - ML-NMR
@@ -12,7 +12,7 @@ I am a Biostatistician passionate about Health Economics & Outcomes Research (HE
 - Evidence Synthesis
 - Health Technology Assessment (HTA)
 
-### 🛠️ Technical Skills
+### Technical Skills
 - R
 - Git & GitHub
 - Survival Analysis
@@ -20,16 +20,16 @@ I am a Biostatistician passionate about Health Economics & Outcomes Research (HE
 - Data Visualization
 - Evidence Synthesis
 
-### 🌱 Currently Learning
+### Currently Learning
 - Economic Modelling
 - Advanced Bayesian Methods
 - Reproducible Research
 
-### 📂 Upcoming Projects
+### Upcoming Projects
 - Survival Analysis in R
 - Bayesian Network Meta-Analysis
 - ML-NMR Tutorial
 - MAIC & STC Examples
 - HEOR Visualizations
 
-📫 Feel free to connect and collaborate!
+Feel free to connect and collaborate!
